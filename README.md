@@ -106,12 +106,6 @@ tests/                  tests unitaires
 Python · Pandas · NumPy · scikit-learn · Gymnasium · Stable-Baselines3 (PPO) · TextBlob · feedparser ·
 yfinance · Plotly · Streamlit · pytest
 
-## Déploiement
-
-Vercel ne convient pas (pas de serveur Python persistant ni de WebSocket). Le plus simple est
-**Streamlit Community Cloud** : pousser le dépôt sur GitHub, créer une app sur share.streamlit.io et
-indiquer `app.py` comme fichier principal.
-
 ## Limites
 
 - Un backtest ne garantit pas la performance future.
