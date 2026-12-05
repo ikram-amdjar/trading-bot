@@ -120,7 +120,6 @@ yfinance · Plotly · Streamlit · pytest
 
 - Ré-entraînement périodique des modèles (*walk-forward*).
 - Sentiment financier avec FinBERT et historique de news daté pour backtester le NLP.
-- Vente à découvert, taille de position selon le risque, stop-loss.
 
 ## Auteure
 
